@@ -1,0 +1,12 @@
+body {
+  text-align: center;
+  background: #eee;
+}
+
+#square {
+  width: 100px;
+  height: 100px;
+  background: #3498db;
+  margin: 50px auto;
+  box-shadow: 20px 20px 20px black;
+}
